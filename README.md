@@ -33,3 +33,14 @@ The server should now be running. You can access the application by opening a we
 ```bash
   http://localhost:3000
 ```
+# Product API
+
+## Tech Stack
+- Node.js
+- Express.js
+
+## How to Run
+
+```bash
+npm install
+node server.js
